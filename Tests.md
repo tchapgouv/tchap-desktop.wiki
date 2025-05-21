@@ -1,14 +1,14 @@
 ## Testing tchap desktop specificities
 
-- Download and upload a file
-- Receive a notification
-- Start and receive a call
-- Search a message in an encrypted room
-- Links received in a tchap are opening the default browser
-- Login using proconnect
-- Start create an account flow
-- Start forgot password flow
-- Close existing session and reopen. It should load the existing session
+- [ ] Download and upload a file
+- [ ] Receive a notification
+- [ ] Start and receive a call
+- [ ] Search a message in an encrypted room
+- [ ] Links received in a tchap are opening the default browser
+- [ ] Login using proconnect
+- [ ] Start create an account flow
+- [ ] Start forgot password flow
+- [ ] Close existing session and reopen. It should load the existing session
 
 
 ## Testing base features of tchap Web (Optional)
