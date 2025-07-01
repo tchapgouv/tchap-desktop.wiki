@@ -2,13 +2,18 @@
 
 - [ ] Download and upload a file
 - [ ] Receive a notification
-- [ ] Start and receive a call
+- [ ] Start and receive a voice call
+- [ ] Start and receive a video call
 - [ ] Search a message in an encrypted room
+- [ ] Search a message in a public room
+- [ ] Reinitilizing the search should start the indexation again
 - [ ] Links received in a tchap are opening the default browser
 - [ ] Login using proconnect
 - [ ] Start create an account flow
 - [ ] Start forgot password flow
 - [ ] Close existing session and reopen. It should load the existing session
+- [ ] Close existing session and reopen. It should load the existing indexed messages and rooms
+- [ ] Log out. It should clear all session and indexed data. Try to reopen the app, it should be tchap welcome page
 - [ ] Offline tests
 
 
