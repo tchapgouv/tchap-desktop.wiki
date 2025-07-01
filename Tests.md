@@ -9,6 +9,7 @@
 - [ ] Start create an account flow
 - [ ] Start forgot password flow
 - [ ] Close existing session and reopen. It should load the existing session
+- [ ] Offline tests
 
 
 ## Testing base features of tchap Web (Optional)
