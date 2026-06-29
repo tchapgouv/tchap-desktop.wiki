@@ -1,0 +1,36 @@
+A tchap-desktop release is always link to a tchap-web release.  Both versions need to stay aligned
+
+1. Create a web version following those instructions https://github.com/tchapgouv/tchap-web-v4/wiki#release-process
+2. Follow those steps describe here https://github.com/tchapgouv/tchap-web-v4/wiki#release-process
+```
+git checkout bump-4.21.0
+/scripts/update-version.sh 4.21.0
+# Update by the release version date in package.json for the values tchap-web_archive_name in each environnement
+# Be sure that the values for each env in package.json are set as wished, they will be used by the build process
+git add .
+git commit -m "Bump to 4.21.0"
+git push origin bump-4.21.0
+
+# Wait that the CI to run, it should generate a DEV version that can be used to test (can be found in the action summary artifact)
+
+```
+
+3. If everything is good, merge the PR
+4. Go back to main branch and create tag
+```
+git checkout master
+git tag tchap-4.21.0
+git push origin tchap-4.21.0
+
+
+```
+5. This should trigger the CI to create the releases 
+6. In the artifacts, you should find : 
+- 3 files latest.json (latest_dev.json, latest_preprod.json, latest_prod.json) . They are used by the tauri autoupdater plugin
+- *.sig, the sig files are also used for the autoupdater 
+- A *_no_updater.msi version for windows in each environement
+
+7. Create a web release in tchap-infra. It is in this process that the latest.json will be updated on our servers and trigger the autoupdate. You can find an exemple of PR in tchap-infra 
+
+
+
