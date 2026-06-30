@@ -33,4 +33,4 @@ git push origin tchap-4.21.0
 7. Create a web release in tchap-infra. It is in this process that the latest.json will be updated on our servers and trigger the autoupdate. You can find an exemple of PR in tchap-infra 
 
 
-
+Note : there is a flag in tchap-infra to deploy tchap-web without deploying tchap desktop. 
