@@ -5,12 +5,18 @@ A tchap-desktop release is always link to a tchap-web release.  Both versions ne
 ```
 export TCHAP_VERSION=4.21.0
 git checkout bump-$TCHAP_VERSION
-/scripts/update-version.sh $TCHAP_VERSION
-# Update by the release version date in package.json for the values tchap-web_archive_name in each environnement
+# 1. Create a branch named "bump-to-4.21.0" 
+
+git checkout -b bump-to-$TCHAP_VERSION master
+
+
+./scripts/update-version.sh $TCHAP_VERSION
+
+# Check that the release version date in package.json for the values tchap-web_archive_name in each environnement are correct
 # Be sure that the values for each env in package.json are set as wished, they will be used by the build process
 git add .
 git commit -m "Bump to $TCHAP_VERSION"
-git push origin bump-$TCHAP_VERSION
+git push origin bump-to-$TCHAP_VERSION
 
 # Wait that the CI to run, it should generate a DEV version that can be used to test (can be found in the action summary artifact)
 
