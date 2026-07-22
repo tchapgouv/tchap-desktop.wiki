@@ -21,7 +21,7 @@ git push origin bump-to-$TCHAP_VERSION
 # Wait that the CI to run, it should generate a DEV version that can be used to test (can be found in the action summary artifact)
 
 ```
-
+2. Create a PR
 3. If everything is good, merge the PR
 4. Go back to main branch and create tag
 ```
