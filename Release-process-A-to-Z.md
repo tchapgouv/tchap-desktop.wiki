@@ -26,6 +26,7 @@ git push origin bump-to-$TCHAP_VERSION
 4. Go back to main branch and create tag
 ```
 git checkout master
+git pull
 git tag tchap-$TCHAP_VERSION
 git push origin tchap-$TCHAP_VERSION
 
